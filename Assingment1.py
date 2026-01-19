@@ -216,24 +216,24 @@ from symbol import except_clause
 #         print("Enter the valid integer")
 
 
-# try:
-#     age=int(input("Enter your age: "))
-#     free_trail=input("Enter your free trail (True/False): ")
-#     if age<25 or free_trail=="True":
-#         print("Eligible for Student Discount")
-#     else:
-#         print("Not Eligible for Student Discount")
-# except ValueError:
-#     print("Enter the Valid Integer")
-
 try:
-    x7=int(input("Enter your number: "))
-    if x7%4==0 or x7%6==0:
-        print("Number is divisible by 4 or 6")
+    age=int(input("Enter your age: "))
+    free_trail=input("Enter your free trail (True/False): ")
+    if age<25 or free_trail=="True":
+        print("Eligible for Student Discount")
     else:
-        print("Number is not divisible by 4 or 6")
+        print("Not Eligible for Student Discount")
 except ValueError:
-    print("Enter the valid integer")
+    print("Enter the Valid Integer")
+
+# try:
+#     x7=int(input("Enter your number: "))
+#     if x7%4==0 or x7%6==0:
+#         print("Number is divisible by 4 or 6")
+#     else:
+#         print("Number is not divisible by 4 or 6")
+# except ValueError:
+#     print("Enter the valid integer")
 
 
 
